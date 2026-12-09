@@ -37,9 +37,9 @@ window.EDUPATH_COURSES = [
       { name: 'Final project: a recorded conversation with feedback', lessons: 3, time: '2h 30m' }
     ],
     instructor: {
-      name: 'Nadia Farouk',
-      role: 'English Language Lead',
-      bio: 'Twelve years teaching English to adults, CELTA and DELTA qualified. Nadia has prepared learners for work, study and relocation in eight countries.'
+      name: 'Tutor 1',
+      role: 'Sample profile',
+      bio: 'Placeholder profile written for this demonstration site. Not a real person, and none of the qualifications shown are real.'
     },
     requirements: [
       'A2 level English or above (you can handle simple conversations)',
@@ -83,9 +83,9 @@ window.EDUPATH_COURSES = [
       { name: 'Linking ideas: clauses, relative clauses, connectors', lessons: 5, time: '3h 15m' }
     ],
     instructor: {
-      name: 'Nadia Farouk',
-      role: 'English Language Lead',
-      bio: 'Twelve years teaching English to adults, CELTA and DELTA qualified. Nadia has prepared learners for work, study and relocation in eight countries.'
+      name: 'Tutor 1',
+      role: 'Sample profile',
+      bio: 'Placeholder profile written for this demonstration site. Not a real person, and none of the qualifications shown are real.'
     },
     requirements: [
       'A2 level English or above',
@@ -132,9 +132,9 @@ window.EDUPATH_COURSES = [
       { name: 'Final project: build and publish your site', lessons: 5, time: '4h 45m' }
     ],
     instructor: {
-      name: 'Omar Haddad',
-      role: 'Programming Instructor',
-      bio: 'Front-end engineer turned teacher. Omar has shipped interfaces for fintech and media products and taught more than 900 beginners their first lines of code.'
+      name: 'Tutor 2',
+      role: 'Sample profile',
+      bio: 'Placeholder profile written for this demonstration site. Not a real person, and none of the qualifications shown are real.'
     },
     requirements: [
       'A laptop or desktop computer (Windows, macOS or Linux)',
@@ -179,9 +179,9 @@ window.EDUPATH_COURSES = [
       { name: 'Final project: automate a real task', lessons: 5, time: '4h 20m' }
     ],
     instructor: {
-      name: 'Omar Haddad',
-      role: 'Programming Instructor',
-      bio: 'Front-end engineer turned teacher. Omar has shipped interfaces for fintech and media products and taught more than 900 beginners their first lines of code.'
+      name: 'Tutor 2',
+      role: 'Sample profile',
+      bio: 'Placeholder profile written for this demonstration site. Not a real person, and none of the qualifications shown are real.'
     },
     requirements: [
       'A laptop or desktop computer',
@@ -225,9 +225,9 @@ window.EDUPATH_COURSES = [
       { name: 'Final project: a visual identity for a small brand', lessons: 5, time: '4h 00m' }
     ],
     instructor: {
-      name: 'Layla Mansour',
-      role: 'Design Instructor',
-      bio: 'Brand and editorial designer with ten years in agencies. Layla has designed identities for cultural organisations, cafés and two national campaigns.'
+      name: 'Tutor 3',
+      role: 'Sample profile',
+      bio: 'Placeholder profile written for this demonstration site. Not a real person, and none of the qualifications shown are real.'
     },
     requirements: [
       'A computer that can run Figma (free) or similar design software',
@@ -272,9 +272,9 @@ window.EDUPATH_COURSES = [
       { name: 'Final project: case study and presentation', lessons: 5, time: '4h 40m' }
     ],
     instructor: {
-      name: 'Layla Mansour',
-      role: 'Design Instructor',
-      bio: 'Brand and editorial designer with ten years in agencies. Layla has designed identities for cultural organisations, cafés and two national campaigns.'
+      name: 'Tutor 3',
+      role: 'Sample profile',
+      bio: 'Placeholder profile written for this demonstration site. Not a real person, and none of the qualifications shown are real.'
     },
     requirements: [
       'Comfortable with a vector tool (Illustrator, Affinity or Figma)',
@@ -317,9 +317,9 @@ window.EDUPATH_COURSES = [
       { name: 'Final talk with full feedback', lessons: 4, time: '2h 40m' }
     ],
     instructor: {
-      name: 'Nadia Farouk',
-      role: 'English Language Lead',
-      bio: 'Twelve years teaching English to adults, CELTA and DELTA qualified. Nadia has prepared learners for work, study and relocation in eight countries.'
+      name: 'Tutor 1',
+      role: 'Sample profile',
+      bio: 'Placeholder profile written for this demonstration site. Not a real person, and none of the qualifications shown are real.'
     },
     requirements: [
       'A phone or laptop that can record video',
@@ -362,9 +362,9 @@ window.EDUPATH_COURSES = [
       { name: 'Offers, questions and next steps', lessons: 2, time: '1h 10m' }
     ],
     instructor: {
-      name: 'Nadia Farouk',
-      role: 'English Language Lead',
-      bio: 'Twelve years teaching English to adults, CELTA and DELTA qualified. Nadia has prepared learners for work, study and relocation in eight countries.'
+      name: 'Tutor 1',
+      role: 'Sample profile',
+      bio: 'Placeholder profile written for this demonstration site. Not a real person, and none of the qualifications shown are real.'
     },
     requirements: [
       'A current CV (even a rough one)',
