@@ -39,7 +39,6 @@ window.EDUPATH_COURSES = [
     instructor: {
       name: 'Nadia Farouk',
       role: 'English Language Lead',
-      image: 'assets/img/instructor-1.jpg',
       bio: 'Twelve years teaching English to adults, CELTA and DELTA qualified. Nadia has prepared learners for work, study and relocation in eight countries.'
     },
     requirements: [
@@ -86,7 +85,6 @@ window.EDUPATH_COURSES = [
     instructor: {
       name: 'Nadia Farouk',
       role: 'English Language Lead',
-      image: 'assets/img/instructor-1.jpg',
       bio: 'Twelve years teaching English to adults, CELTA and DELTA qualified. Nadia has prepared learners for work, study and relocation in eight countries.'
     },
     requirements: [
@@ -136,7 +134,6 @@ window.EDUPATH_COURSES = [
     instructor: {
       name: 'Omar Haddad',
       role: 'Programming Instructor',
-      image: 'assets/img/instructor-2.jpg',
       bio: 'Front-end engineer turned teacher. Omar has shipped interfaces for fintech and media products and taught more than 900 beginners their first lines of code.'
     },
     requirements: [
@@ -184,7 +181,6 @@ window.EDUPATH_COURSES = [
     instructor: {
       name: 'Omar Haddad',
       role: 'Programming Instructor',
-      image: 'assets/img/instructor-2.jpg',
       bio: 'Front-end engineer turned teacher. Omar has shipped interfaces for fintech and media products and taught more than 900 beginners their first lines of code.'
     },
     requirements: [
@@ -231,7 +227,6 @@ window.EDUPATH_COURSES = [
     instructor: {
       name: 'Layla Mansour',
       role: 'Design Instructor',
-      image: 'assets/img/instructor-3.jpg',
       bio: 'Brand and editorial designer with ten years in agencies. Layla has designed identities for cultural organisations, cafés and two national campaigns.'
     },
     requirements: [
@@ -279,7 +274,6 @@ window.EDUPATH_COURSES = [
     instructor: {
       name: 'Layla Mansour',
       role: 'Design Instructor',
-      image: 'assets/img/instructor-3.jpg',
       bio: 'Brand and editorial designer with ten years in agencies. Layla has designed identities for cultural organisations, cafés and two national campaigns.'
     },
     requirements: [
@@ -325,7 +319,6 @@ window.EDUPATH_COURSES = [
     instructor: {
       name: 'Nadia Farouk',
       role: 'English Language Lead',
-      image: 'assets/img/instructor-1.jpg',
       bio: 'Twelve years teaching English to adults, CELTA and DELTA qualified. Nadia has prepared learners for work, study and relocation in eight countries.'
     },
     requirements: [
@@ -371,7 +364,6 @@ window.EDUPATH_COURSES = [
     instructor: {
       name: 'Nadia Farouk',
       role: 'English Language Lead',
-      image: 'assets/img/instructor-1.jpg',
       bio: 'Twelve years teaching English to adults, CELTA and DELTA qualified. Nadia has prepared learners for work, study and relocation in eight countries.'
     },
     requirements: [

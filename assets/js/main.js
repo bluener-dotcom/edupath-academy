@@ -220,7 +220,7 @@
         '<div class="block">' +
           '<h2>Your instructor</h2>' +
           '<div class="instructor-box">' +
-            '<img src="' + course.instructor.image + '" alt="' + course.instructor.name + '" width="480" height="480">' +
+            '<div class="avatar avatar--sm" aria-hidden="true">' + course.instructor.name.split(" ").map(function (w) { return w.charAt(0); }).join("") + '</div>' +
             '<div><strong>' + course.instructor.name + '</strong><em>' + course.instructor.role + '</em><p>' + course.instructor.bio + '</p></div>' +
           '</div>' +
         '</div>' +
