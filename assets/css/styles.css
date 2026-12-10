@@ -1214,3 +1214,15 @@ body.modal-open { overflow: hidden; }
   box-shadow: 0 6px 18px -14px rgba(22, 19, 14, .7);
 }
 .site-header { top: var(--demo-h, 0px); }
+
+/* keep the pinned notice compact so it does not eat the screen */
+@media (min-width: 900px) {
+  .demo-bar__inner { grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+}
+@media (max-width: 899px) {
+  .demo-bar { padding: 9px 0; }
+  .demo-bar p { font-size: .8rem; line-height: 1.45; }
+}
+@media (max-width: 639px) {
+  .demo-bar__ar { display: none; }
+}
