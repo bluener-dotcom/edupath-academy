@@ -1152,7 +1152,6 @@ body.modal-open { overflow: hidden; }
 .photo-placeholder small { font-size: 0.8rem; }
 
 /* sample-data labels, attached to the figures themselves */
-.price::after,
 .enroll-card__price::after,
 .stat strong::after {
 
@@ -1169,4 +1168,14 @@ body.modal-open { overflow: hidden; }
   vertical-align: middle;
   white-space: nowrap;
   opacity: .7;
+}
+
+/* the card price carries its label inline, so it cannot drift away from the number */
+.price small::after {
+  content: " · sample data";
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  opacity: .85;
 }
