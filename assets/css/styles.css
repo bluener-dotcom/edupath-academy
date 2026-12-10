@@ -1179,3 +1179,29 @@ body.modal-open { overflow: hidden; }
   text-transform: uppercase;
   opacity: .85;
 }
+
+/* the hero copies of the same figures carry the same label as the band */
+.hero__badge strong { position: relative; }
+.hero__badge strong::after {
+  content: "sample data";
+  display: block;
+  margin-top: 3px;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  opacity: .6;
+}
+.chip-inline {
+  display: inline-block;
+  margin-inline-start: 6px;
+  padding: 1px 6px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  vertical-align: middle;
+  opacity: .65;
+}
