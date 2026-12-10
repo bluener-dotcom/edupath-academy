@@ -1150,3 +1150,23 @@ body.modal-open { overflow: hidden; }
 }
 .photo-placeholder span { font-weight: 700; color: var(--ink-soft); }
 .photo-placeholder small { font-size: 0.8rem; }
+
+/* sample-data labels, attached to the figures themselves */
+.price::after,
+.enroll-card__price::after,
+.stat strong::after {
+
+  content: "Sample data";
+  display: inline-block;
+  margin-inline-start: 8px;
+  padding: 2px 8px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 10px;
+  line-height: 1.6;
+  font-weight: 600;
+  letter-spacing: .02em;
+  vertical-align: middle;
+  white-space: nowrap;
+  opacity: .7;
+}
