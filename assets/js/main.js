@@ -50,7 +50,6 @@
           '<div class="course-card__meta">' +
             '<span>' + icon('clock') + course.duration + '</span>' +
             '<span>' + icon('book') + course.lessons + ' lessons</span>' +
-            '<span>' + icon('star') + course.rating.toFixed(1) + '</span>' +
           '</div>' +
           '<div class="course-card__foot">' +
             '<div class="price">' + money(course.price) + '<small>one-time</small></div>' +
@@ -264,7 +263,7 @@
     var summary = modal.querySelector('[data-modal-course]');
     if (summary) {
       summary.innerHTML = '<img src="' + course.image + '" alt="" width="1200" height="800">' +
-        '<div><strong>' + course.title + '</strong><span>' + course.level + ' &middot; ' + course.duration + ' &middot; ' + money(course.price) + '</span></div>';
+        '<div><strong>' + course.title + '</strong><span>' + course.level + ' &middot; ' + course.duration + ' &middot; ' + money(course.price) + '<span class="chip-inline">sample data</span></span></div>';
     }
 
     function open() {
